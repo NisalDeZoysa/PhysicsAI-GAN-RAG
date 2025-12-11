@@ -1,0 +1,5 @@
+venv/
+.env
+chroma_storage_subjects/
+frontend/node_modules/
+frontend/package-lock.json
